@@ -5,7 +5,14 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-option(MITI_BUILD_TESTS "Build libmiti's tests" ON)
+# The tests follow BUILD_TESTING where it is set: the ROS buildfarm passes BUILD_TESTING=OFF and
+# installs no test dependencies, so GTest is not there.
+if(DEFINED BUILD_TESTING)
+  set(MITI_BUILD_TESTS_DEFAULT ${BUILD_TESTING})
+else()
+  set(MITI_BUILD_TESTS_DEFAULT ON)
+endif()
+option(MITI_BUILD_TESTS "Build libmiti's tests" ${MITI_BUILD_TESTS_DEFAULT})
 option(MITI_BUILD_EXAMPLES "Build libmiti's examples" ON)
 
 # Boost 1.74 (Ubuntu 22.04) is the oldest supported: Asio and Beast, both header-only. Boost's own
