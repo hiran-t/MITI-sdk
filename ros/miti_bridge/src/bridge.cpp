@@ -1,6 +1,7 @@
 #include "bridge.hpp"
 
 #include <algorithm>
+#include <iterator>
 #include <optional>
 
 #include <ament_index_cpp/get_resources.hpp>
@@ -279,13 +280,14 @@ void Bridge::expire()
     if (service.client) service.client->expire(now);
   }
   for (auto request = parameter_requests_.begin(); request != parameter_requests_.end(); ) {
-    std::lock_guard<std::mutex> request_lock((*request)->mutex);
-    if ((*request)->answered || (*request)->deadline <= now) {
-      (*request)->answer();
-      request = parameter_requests_.erase(request);
-    } else {
-      ++request;
+    bool finished;
+    {
+      std::lock_guard<std::mutex> request_lock((*request)->mutex);
+      finished = (*request)->answered || (*request)->deadline <= now;
+      if (finished) (*request)->answer();
     }
+    // Erased only once its mutex is unlocked: the list may hold the last reference to it.
+    request = finished ? parameter_requests_.erase(request) : std::next(request);
   }
 }
 
