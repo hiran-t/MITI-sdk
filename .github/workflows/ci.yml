@@ -224,5 +224,11 @@ jobs:
           pixi run -e $env:DISTRO pwsh -NoProfile -Command
           ". ./install/$env:DISTRO/local_setup.ps1; ros2 launch miti_bridge miti_start --show-args"
       - run: pixi run -e $DISTRO install
+      # Full page heap for the bridge: a use of freed heap memory faults where it happens, instead
+      # of corrupting the heap for a crash somewhere else later. ASan on Linux misses some, such as
+      # a freed mutex that glibc unlocks.
+      - name: Page heap for miti_bridge
+        shell: pwsh
+        run: '& "C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\gflags.exe" /p /enable miti_bridge.exe /full'
       - name: Conformance against miti_bridge
         run: pixi run -e $DISTRO bash conformance/run.sh miti-bridge install/$DISTRO/lib/miti_bridge/miti_bridge
