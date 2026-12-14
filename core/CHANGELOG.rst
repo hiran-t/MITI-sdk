@@ -2,6 +2,11 @@
 Changelog for package libmiti
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* ``MITI_BUILD_TESTS`` follows ``BUILD_TESTING`` when it is set. With ``BUILD_TESTING=OFF``, as the
+  ROS buildfarm builds packages, GTest is no longer looked for.
+
 0.1.3 (2026-11-23)
 ------------------
 * A subscription with ``maxRate`` can also ask for ``keepNewest``: when the rate holds a message
