@@ -2,6 +2,15 @@
 Changelog for package miti_bridge
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.1.4 (2026-12-14)
+------------------
+* The bridge no longer unlocks a parameter request it has freed. An answered or timed-out
+  ``getParameters`` request was removed while its lock was held; on Windows this corrupted the heap
+  and the bridge crashed soon after.
+* Built on libmiti 0.1.4, which builds on the ROS buildfarm with ``BUILD_TESTING=OFF``.
+* ``edge`` Docker images, ``ghcr.io/hiran-t/miti-bridge:edge-humble`` and ``:edge-jazzy``, follow
+  ``main``; ``docker/source.Dockerfile`` builds the image from a checkout.
+
 0.1.3 (2026-11-23)
 ------------------
 * A transient-local publisher that starts after a client subscribed is delivered: the bridge
