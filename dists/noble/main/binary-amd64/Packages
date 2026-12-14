@@ -1,0 +1,105 @@
+Package: ros-jazzy-libmiti
+Architecture: amd64
+Version: 0.1.2-0noble
+Priority: optional
+Section: misc
+Maintainer: "MITI Contributors" <thongpanchang.h@gmail.com>
+Installed-Size: 4350
+Depends: libturbojpeg0-dev
+Filename: pool/main/noble/ros-jazzy-libmiti_0.1.2-0noble_amd64.deb
+Size: 576142
+MD5sum: b1f787c6d862cdc8d6b811b5af04d035
+SHA1: 1d55dcfc65b431cade7e50354e6652b69c1cae34
+SHA256: 4337109337042dc575312cbcebd7c6ef03f4f2e8b2b2a1c8cfabd123e954dfcb
+SHA512: 2a03d87102cca12463421e47397fc37948f0cee88f52a88f01362d51aa494827836d10ef723a12d45c48aa187b46ae9c03fa2353bc3c7a12ca5103a056962a6d
+Homepage: https://index.ros.org/p/libmiti/#jazzy
+Description: Serves MITI over WebSocket with the MITI protocol.
+ Plain CMake, no ROS dependency; the package.xml lets colcon and rosdep build it in a ROS workspace.
+
+Package: ros-jazzy-libmiti
+Architecture: amd64
+Version: 0.1.3-0noble
+Priority: optional
+Section: misc
+Maintainer: "MITI Contributors" <thongpanchang.h@gmail.com>
+Installed-Size: 4363
+Depends: libturbojpeg0-dev
+Filename: pool/main/noble/ros-jazzy-libmiti_0.1.3-0noble_amd64.deb
+Size: 580046
+MD5sum: d23e6957e4986800dde1d326a7c37c48
+SHA1: b6e1b2187f5cfd29e6a940139af846a72de3e232
+SHA256: 08d9397b9cc93aea7a1180a3a331ee719f71ef3ec7610a4d1039a74a0a9917ea
+SHA512: cc95b85497051a405a71080d9a02851fdbdd462804a80268bac97b64028f1b9aa6e555fd469a0bea116379a5436ee60b59ff7f447fe54cf2a671e4e0e32f7e09
+Homepage: https://index.ros.org/p/libmiti/#jazzy
+Description: Serves MITI over WebSocket with the MITI protocol.
+ Plain CMake, no ROS dependency; the package.xml lets colcon and rosdep build it in a ROS workspace.
+
+Package: ros-jazzy-libmiti
+Architecture: amd64
+Version: 0.1.4-0noble
+Priority: optional
+Section: misc
+Maintainer: "MITI Contributors" <thongpanchang.h@gmail.com>
+Installed-Size: 4363
+Depends: libturbojpeg0-dev
+Filename: pool/main/noble/ros-jazzy-libmiti_0.1.4-0noble_amd64.deb
+Size: 580124
+MD5sum: 05853ea99481135e126dad73e55a8565
+SHA1: 425cd4efb899f5da94ca744ef485274e65bc3995
+SHA256: fba0ff009dbbee888ce42d9fe87821b54ee15c61e9436b50ea04e69805b685c4
+SHA512: 28d6fdb7e39634e64f3a27fbf03079dd992711957c80c34c7b5ada71fa1ba1fd90df9907a69f2ad15946534d64ab1f710befeec12ba951f0d5b3568b61cd24c6
+Homepage: https://index.ros.org/p/libmiti/#jazzy
+Description: Serves MITI over WebSocket with the MITI protocol.
+ Plain CMake, no ROS dependency; the package.xml lets colcon and rosdep build it in a ROS workspace.
+
+Package: ros-jazzy-miti-bridge
+Architecture: amd64
+Version: 0.1.2-0noble
+Priority: optional
+Section: misc
+Maintainer: "MITI Contributors" <thongpanchang.h@gmail.com>
+Installed-Size: 2272
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libturbojpeg (>= 8c), ros-jazzy-ament-index-cpp, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-rcpputils, ros-jazzy-rmw, ros-jazzy-ros2launch, ros-jazzy-rosgraph-msgs, ros-jazzy-rosidl-typesupport-introspection-cpp
+Filename: pool/main/noble/ros-jazzy-miti-bridge_0.1.2-0noble_amd64.deb
+Size: 647014
+MD5sum: d186c1ccddd4404b7dfe26c22d06e7b7
+SHA1: d7d1c2b80485f81eb481b8725fbad7b16529c0a8
+SHA256: 023ee9c7960581ff798aa048c34d55555d2a6719bd8cf2f7736b12618bede919
+SHA512: f991248add41f05c323d49836123db653514ab25dab727223e922698e9f01540455cef15d96c850ce7c9ef48601a458c9d5f2b426063eb39945dac8f6ba70968
+Homepage: https://index.ros.org/p/miti_bridge/#jazzy
+Description: Serves a ROS 2 robot's topics, services, parameters and meshes to MITI over the MITI protocol, on libmiti.
+
+Package: ros-jazzy-miti-bridge
+Architecture: amd64
+Version: 0.1.3-0noble
+Priority: optional
+Section: misc
+Maintainer: "MITI Contributors" <thongpanchang.h@gmail.com>
+Installed-Size: 2284
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libturbojpeg (>= 8c), ros-jazzy-ament-index-cpp, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-rcpputils, ros-jazzy-rmw, ros-jazzy-ros2launch, ros-jazzy-rosgraph-msgs, ros-jazzy-rosidl-typesupport-introspection-cpp
+Filename: pool/main/noble/ros-jazzy-miti-bridge_0.1.3-0noble_amd64.deb
+Size: 651942
+MD5sum: db1f880f621695f9a2704b722449c935
+SHA1: 1422db6e02a7c3954daebd305e95344226c16816
+SHA256: d8fa13261489f5c448f4ea1afcf8219968a7a4eaba2404355c5412ec5340080a
+SHA512: 26718df2b49915cc92abcc0463d95219c9ee83297816e6eefbc59a6dc5521561cd1367dfc9a5984e7fe7879429645ab9e3cf4f48c38c52eab28ad863dd47559d
+Homepage: https://index.ros.org/p/miti_bridge/#jazzy
+Description: Serves a ROS 2 robot's topics, services, parameters and meshes to MITI over the MITI protocol, on libmiti.
+
+Package: ros-jazzy-miti-bridge
+Architecture: amd64
+Version: 0.1.4-0noble
+Priority: optional
+Section: misc
+Maintainer: "MITI Contributors" <thongpanchang.h@gmail.com>
+Installed-Size: 2284
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libturbojpeg (>= 8c), ros-jazzy-ament-index-cpp, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-rcpputils, ros-jazzy-rmw, ros-jazzy-ros2launch, ros-jazzy-rosgraph-msgs, ros-jazzy-rosidl-typesupport-introspection-cpp
+Filename: pool/main/noble/ros-jazzy-miti-bridge_0.1.4-0noble_amd64.deb
+Size: 652434
+MD5sum: 59e774a507ebae2ba2ec00723f9c23a5
+SHA1: 2c48b8200217a8e8aa35694f5fcf9d249cd1855d
+SHA256: 04de11564383f232833cd1f6646ba48cf4e71d2472f9b1bc1104bf61ff9513e2
+SHA512: 5cb02828dd154e614300d1337f99ef3dbbd0354bf384f11cf5605fef7ac1d25a6095a6add7961619fa706bd81e5430d1c03dfe3cad1ceabba11e13f39a151157
+Homepage: https://index.ros.org/p/miti_bridge/#jazzy
+Description: Serves a ROS 2 robot's topics, services, parameters and meshes to MITI over the MITI protocol, on libmiti.
+

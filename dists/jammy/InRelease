@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: jammy
+Components: main
+Date: Mon, 14 Dec 2026 10:34:56 +0000
+Description: miti_bridge and libmiti for ROS 2
+Label: MITI SDK
+Origin: MITI SDK
+Suite: jammy
+MD5Sum:
+ 5ee37f57dc8c66b3a26c087e5c778e29              191 Release
+ 6c217b92fc4cdf67afa9684f4335bfd1             5517 main/binary-amd64/Packages
+ 99877c854e469ea078382c4f2f0fafa9             1743 main/binary-amd64/Packages.gz
+ 8b2b412087f37509a285c45d7bb07832             5517 main/binary-arm64/Packages
+ 00f57ca150956c312d5c639b0cc6df80             1749 main/binary-arm64/Packages.gz
+SHA1:
+ 69bac9d7fbd07402d2aab082c9b3bb91e7985227              191 Release
+ 90ab533e46686ad59ecda2d6294126515b98ffdc             5517 main/binary-amd64/Packages
+ c9f3c69b8691045c8dfcb8266680bd6ed0698cea             1743 main/binary-amd64/Packages.gz
+ f744d340bab3bf47b4c1f0e5dd732c5d5acd93aa             5517 main/binary-arm64/Packages
+ 97482e74c98cd579fdf0b79bc9e99af3e3deba0b             1749 main/binary-arm64/Packages.gz
+SHA256:
+ b41f97afbfbdcfbc082c3ef4d439412f7b393689fc1b35403103dadfa0d3afd2              191 Release
+ a3438769a27ad4e2dd469b2afa3edc237d40aeaeca2ea3a5fc59b080f970d779             5517 main/binary-amd64/Packages
+ bd5c64e29cd42b6fa7a8a39b10c254b8f7dcc26e704e98a83e9361b732a2e8c1             1743 main/binary-amd64/Packages.gz
+ e21793fe2dffb0d378002005c6df3dd51c2ecad634bf6c67215109d75baedbd8             5517 main/binary-arm64/Packages
+ ab94bce83a9a3f049467c3a624a68d8a2b326f48c791f67b4489a776e7594227             1749 main/binary-arm64/Packages.gz
+SHA512:
+ 4f5554f49724bac8aaff0eb4f021701f7ae2d8a5d0bbc7532e7854c74e9e2d9b1b0a1ab9c662bb21ec0a69507c28cbd85e4745074ba8094b1fd600296cdebb1a              191 Release
+ 23ef6a0d0bb3eef3e807d19c02ab333318bb478146dd0ab0edcb33f2ebd446ea74708414591e3fca7630a2225f4077da09a939f1090cdcd535d19cb0737bea2e             5517 main/binary-amd64/Packages
+ 8334c19aa915f906ee5579c1c76428d26bd5c949f972832147d0bd00503f1edcc2ead46d00b6e4d79868074d2bbc2fc9fa335670b50c9ad2aa1a0eed2e1bd907             1743 main/binary-amd64/Packages.gz
+ 928cfd26d4b3deca20c5993c2b0346661ee95178ad479141b959c60940d2ccedb71dc41336a7138ddd6d2f5f6f28a6c8bc6d237352305f5f03f6166f5ffc4c9f             5517 main/binary-arm64/Packages
+ 9d91e7dbb3a4d0f2f4a0f0d03094639a9ad30bbfcb8353e34d5678382b986465358da7489b20b4a2beabf4af2e541752629bd04a4b66c2ad4b6cadb3a0b4f825             1749 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEjdabhC5ZnaqOB9CllsXcb9I1YjcFAmsfxlAACgkQlsXcb9I1
+YjeWNg/9GiSe8JXPqYVbn+9pXL8/qVOQW187kztLSoP7TCEYAIzYt/hXndovU8Lj
+fmh8deGoikY4LW1OE327cTFRsCqyBc4rOLJqKeVyeU89LM4RrLRcF7DdNYqPQTXv
+FBzfn6IENPg3Bb+yHJwabICtDYjxUOa6IpvSLFZOsAvsdj/SyyhjfTxZGdQ1W7dI
+3iGkFMmaFz2FIGN2mJU2umVZACiiV65hgeVtyQzCjcFwvGsTjdCnxfiyKk7vOoBG
+AfTspC6rqL+SZ5EDnzKnp0YZUnkHKo9wJcr4CD12CNUuMPHQp9+6DaWrWuqiX3TL
+lqhPcwnyqSwnz3VcMASI6NzFK6q2sdlQOHJYSUAjeuShdTMz1s1bwlte8R7CiegD
+LnwOW0njcFQpuWzavPKDdmPI2CfsfnJn/DFjUPZleZ6qEvrsluIou8IABplbF/wK
++r9VKewXNpwLDRWdIuIyuHGvd+1il74ZxY+py3sF2s3oXGCRBmoKQrfgtd2Lv894
+pQCoevfayB5haVqFsWhGZ+OmAfBQZNQPGhIZRaH4HHKPEQlSb7dwshthWER5aqns
++mdoE7GD0ganK21XaNAya9b2Xt1NCpa76LNWpF6UxCbM2Lbo0yCPIxWS+f2gCTNO
+hFeYag3XPDLNExbDLkMhMyqrofxVhRjAkpeWPNoKzGlTqBs7RYU=
+=8K66
+-----END PGP SIGNATURE-----

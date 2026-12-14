@@ -1,0 +1,32 @@
+Architectures: amd64 arm64
+Codename: noble
+Components: main
+Date: Mon, 14 Dec 2026 10:34:56 +0000
+Description: miti_bridge and libmiti for ROS 2
+Label: MITI SDK
+Origin: MITI SDK
+Suite: noble
+MD5Sum:
+ 4a0005cd40139e2ae89564c71aa3fa0d              191 Release
+ cd531115b3174dc36956f18826f86037             5505 main/binary-amd64/Packages
+ 89a9967675a66d41b1abf9da4ea73648             1741 main/binary-amd64/Packages.gz
+ fe834c91fcb7ee19490423da40ff4015             5505 main/binary-arm64/Packages
+ 2e3c6cd1f97abcfdf81dbc0503138689             1734 main/binary-arm64/Packages.gz
+SHA1:
+ 8a9f62fb790b193fdd9499aa938d570229e4b53b              191 Release
+ a59b64dc51afaf3d4d55ea670207c07f0c079bfc             5505 main/binary-amd64/Packages
+ 4403c42835b7734d99c2287e4019eb8f425c07a5             1741 main/binary-amd64/Packages.gz
+ 88e8dadbecd55e59b97fa5eea73bfce88923b7dc             5505 main/binary-arm64/Packages
+ df1bb9c619dc2d71e253b808055824c5c5cf174c             1734 main/binary-arm64/Packages.gz
+SHA256:
+ f9a992b82d574c1913f6125bec23998606adf54d7b1f6bc8631abf16ab7f23a1              191 Release
+ a8398c09f39b95a27ea6c65a6dd6b52f04aadfcf80ffee60ca5a1cb2d1e06802             5505 main/binary-amd64/Packages
+ 1b00e60a3470b2a09ee0cc6b317ae87eebfd3cef75d568ee9b1c0eabd752bdc4             1741 main/binary-amd64/Packages.gz
+ 63de65f01d31352d3ea0f9ef8aca168b6593f56e9ab2c7e1f40357966462270e             5505 main/binary-arm64/Packages
+ ce0df21e97b92bbbeef6a6a5242cb5deacd6a805a5e1c6050bc514c366de4701             1734 main/binary-arm64/Packages.gz
+SHA512:
+ eb721048bdd3124c4d45ae067691d2909512e4edb40ecc3a9c58a441518b8423d319b861e0b92b677f159d1e415e8a02d3f113bda09528ad875c22362e237317              191 Release
+ e3796bd633a7a447d8c1b152d1c72458ca887bd86e2be845c7caf9a52297ef8b2548c7a2d32c4a2b83c70a21de437948527be820ca45c0b440e7bc49a3c263a4             5505 main/binary-amd64/Packages
+ 5a17c264f6a8f4cf40d4a3c037d516ddfe0130549f29c18000febd99fcd8269501d4a9f094bf21f69b107c5f37a1f230c3dadf8bec9913399229a1673620a4b6             1741 main/binary-amd64/Packages.gz
+ 313766360017168476189937756798b6916bf5d60d7637a44c129f0eccebb068d0a198dd38ab14f1b4bd03ea5ff7fc43cf22650d77aafe61991fa8d3be4c97cb             5505 main/binary-arm64/Packages
+ 826deef7d6baa4a1c6500ed5b538a9c849c757905db9b2c5b7892a758a378529c64901cec94df75f169115974a0e1fcbc614c5ebd2f6f6d489a9f8544fa0d55e             1734 main/binary-arm64/Packages.gz
